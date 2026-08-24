@@ -1,0 +1,22 @@
+From: "PayPal Security <security@paypa1-support.net>" <security@paypa1-support.net>
+To: target.user@acme-corp.com
+Subject: URGENT: Security Alert - Account Verification Required
+Date: Mon, 24 Aug 2026 14:30:00 +0000
+Message-ID: <20260824143000.12345@paypa1-support.net>
+Authentication-Results: mx.google.com; spf=fail (google.com: domain of security@paypa1-support.net does not designate 185.159.12.3 as permitted sender); dkim=fail; dmarc=fail action=none
+Received: from mx.google.com ([142.250.0.1]) by target.server.com; Mon, 24 Aug 2026 14:30:05 +0000
+Received: from mail.paypa1-support.net ([185.159.12.3]) by mx.google.com; Mon, 24 Aug 2026 14:30:02 +0000
+Received: from internal.spammer ([192.168.1.105]) by mail.paypa1-support.net; Mon, 24 Aug 2026 14:29:55 +0000
+
+Dear Valued Customer,
+
+We detected unauthorized login attempts on your PayPal account from IP address 185.159.12.3 (Moscow, RU).
+Your account has been temporarily restricted to prevent fraudulent transactions.
+
+You MUST verify your identity within 24 hours to restore full access:
+http://paypa1-support.net/login?token=8f9a2b3c4d5e
+
+Failure to respond immediately will result in permanent account termination.
+
+Sincerely,
+PayPal Security & Risk Management

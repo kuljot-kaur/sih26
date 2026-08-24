@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Email Forensic Dossier",
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "object",
+      "properties": {
+        "risk_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "classification": { "type": "string", "enum": ["clean", "suspicious", "malicious"] },
+        "threat_type": { "type": "string" },
+        "mitre_attack_tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["risk_score", "classification"]
+    },
+    "routing_hops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "hop_number": { "type": "integer" },
+          "ip_address": { "type": "string" },
+          "hostname": { "type": "string" },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "geolocation": {
+            "type": "object",
+            "properties": {
+              "country": { "type": "string" },
+              "city": { "type": "string" },
+              "latitude": { "type": "number" },
+              "longitude": { "type": "number" }
+            }
+          },
+          "is_internal_relay": { "type": "boolean" }
+        },
+        "required": ["hop_number", "ip_address", "timestamp"]
+      }
+    },
+    "authenticity_checks": {
+      "type": "object",
+      "properties": {
+        "spf": { "type": "string", "enum": ["pass", "fail", "softfail", "neutral", "none"] },
+        "dkim": { "type": "string", "enum": ["pass", "fail", "none"] },
+        "dmarc": { "type": "string", "enum": ["pass", "fail", "none"] }
+      },
+      "required": ["spf", "dkim", "dmarc"]
+    },
+    "deception_indicators": {
+      "type": "object",
+      "properties": {
+        "spoofed_headers": { "type": "boolean" },
+        "display_name_mismatch": { "type": "boolean" },
+        "domain_typosquatting": {
+          "type": "object",
+          "properties": {
+            "detected": { "type": "boolean" },
+            "target_domain": { "type": "string" },
+            "levenshtein_distance": { "type": "integer" }
+          }
+        },
+        "suspicious_urls": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "filename": { "type": "string" },
+          "content_type": { "type": "string" },
+          "size_bytes": { "type": "integer" },
+          "md5": { "type": "string" },
+          "sha256": { "type": "string" },
+          "is_executable": { "type": "boolean" },
+          "is_suspicious": { "type": "boolean" },
+          "risk_description": { "type": "string" }
+        },
+        "required": ["filename", "md5", "sha256"]
+      }
+    },
+    "ai_forensic_explanation": {
+      "type": "object",
+      "properties": {
+        "narrative": { "type": "string" },
+        "deceptive_phrases": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "urgency_triggers": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["narrative"]
+    },
+    "mitigation_playbooks": {
+      "type": "object",
+      "properties": {
+        "yara_rule": { "type": "string", "description": "A valid YARA rule identifying the specific indicators found in the email" },
+        "soar_script": { "type": "string", "description": "A Python script stub to block the originating IP or sender domain" }
+      },
+      "required": ["yara_rule", "soar_script"]
+    }
+  },
+  "required": ["summary", "routing_hops", "authenticity_checks", "mitigation_playbooks"]
+}

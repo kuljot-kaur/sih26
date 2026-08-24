@@ -1,0 +1,68 @@
+[
+  {
+    "id": "email_001",
+    "subject": "ACTION REQUIRED: Verify Your Account Immediately",
+    "from": "noreply@paypa1-verify.net",
+    "display_name": "PayPal Support",
+    "to": "user@example.com",
+    "date": "2024-01-15T09:23:00Z",
+    "threat_type": "PHISHING",
+    "body_preview": "Your PayPal account has unusual activity. Click the link below to verify your identity within 24 hours...",
+    "raw_content": "Received: from mail.paypa1-verify.net ([203.45.23.1]) by mx.google.com; Mon, 15 Jan 2024 09:23:05 -0000\nReceived: from internal.spammer ([192.168.1.100]) by mail.paypa1-verify.net; Mon, 15 Jan 2024 09:22:15 -0000\nAuthentication-Results: mx.google.com; spf=fail (google.com: domain of noreply@paypa1-verify.net does not designate 203.45.23.1 as permitted sender); dkim=fail; dmarc=fail\nFrom: \"PayPal Support\" <noreply@paypa1-verify.net>\nTo: <user@example.com>\nSubject: ACTION REQUIRED: Verify Your Account Immediately\nDate: Mon, 15 Jan 2024 09:23:00 -0000\n\nDear Customer,\n\nYour PayPal account has unusual activity. Click the link below to verify your identity within 24 hours or your account will be permanently locked.\n\nhttps://bit.ly/xyz\n\nThank you,\nPayPal Security Team"
+  },
+  {
+    "id": "email_002",
+    "subject": "Updated Invoice #2024-001 - Urgent Approval Required",
+    "from": "cfo@acme-corp.net",
+    "display_name": "CFO - Finance Department",
+    "to": "accounting@acme-corp.com",
+    "date": "2024-01-15T14:45:00Z",
+    "threat_type": "SPEAR_PHISHING",
+    "body_preview": "Please process payment for this invoice ASAP. Wire transfer details updated. Contact me if you have questions...",
+    "raw_content": "Received: from mail.acme-corp.net ([41.138.12.5]) by mail.acme-corp.com; Mon, 15 Jan 2024 14:45:05 -0000\nAuthentication-Results: mail.acme-corp.com; spf=none; dkim=none; dmarc=none\nFrom: \"CFO - Finance Department\" <cfo@acme-corp.net>\nTo: <accounting@acme-corp.com>\nSubject: Updated Invoice #2024-001 - Urgent Approval Required\nDate: Mon, 15 Jan 2024 14:45:00 -0000\n\nTeam,\n\nPlease process payment for this invoice ASAP. Wire transfer details have been updated. Contact me if you have questions, but this needs to go out today.\n\nRegards,\nCFO"
+  },
+  {
+    "id": "email_003",
+    "subject": "Q4 Financial Results - Strictly Confidential",
+    "from": "hr-dept@company-resources.info",
+    "display_name": "Human Resources",
+    "to": "all-staff@company.com",
+    "date": "2024-01-16T10:00:00Z",
+    "threat_type": "MALWARE_DELIVERY",
+    "body_preview": "Attached are the final Q4 results. Please review before the all-hands meeting...",
+    "raw_content": "Received: from smtp.company-resources.info ([185.159.24.12]) by mail.company.com; Tue, 16 Jan 2024 10:00:10 -0000\nAuthentication-Results: mail.company.com; spf=softfail; dkim=none; dmarc=none\nFrom: \"Human Resources\" <hr-dept@company-resources.info>\nTo: <all-staff@company.com>\nSubject: Q4 Financial Results - Strictly Confidential\nDate: Tue, 16 Jan 2024 10:00:00 -0000\n\nAttached are the final Q4 results. Please review before the all-hands meeting.\n\nhttp://company-resources.info/q4_financial_results.pdf"
+  },
+  {
+    "id": "email_004",
+    "subject": "Team Lunch this Friday",
+    "from": "admin@company.com",
+    "display_name": "Office Admin",
+    "to": "team@company.com",
+    "date": "2024-01-17T11:30:00Z",
+    "threat_type": "LEGITIMATE",
+    "body_preview": "Hi everyone, we're doing a team lunch this Friday at noon. Please let me know your dietary restrictions...",
+    "raw_content": "Received: from internal-mail.company.com ([10.0.0.5]) by mail.company.com; Wed, 17 Jan 2024 11:30:02 -0000\nAuthentication-Results: mail.company.com; spf=pass; dkim=pass; dmarc=pass\nFrom: \"Office Admin\" <admin@company.com>\nTo: <team@company.com>\nSubject: Team Lunch this Friday\nDate: Wed, 17 Jan 2024 11:30:00 -0000\n\nHi everyone, we're doing a team lunch this Friday at noon. Please let me know your dietary restrictions.\n\nThanks,\nAdmin"
+  },
+  {
+    "id": "email_005",
+    "subject": "Weekly Engineering Sprint Review Notes",
+    "from": "tech-lead@company.com",
+    "display_name": "DevOps Engineering Lead",
+    "to": "dev-team@company.com",
+    "date": "2024-01-18T16:00:00Z",
+    "threat_type": "LEGITIMATE",
+    "body_preview": "Here are the key takeaways from today's sprint review: API latency reduced by 25%, deployment pipeline green...",
+    "raw_content": "Received: from mail.company.com ([10.0.0.8]) by mail.company.com; Thu, 18 Jan 2024 16:00:01 -0000\nAuthentication-Results: mail.company.com; spf=pass; dkim=pass; dmarc=pass\nFrom: \"DevOps Engineering Lead\" <tech-lead@company.com>\nTo: <dev-team@company.com>\nSubject: Weekly Engineering Sprint Review Notes\nDate: Thu, 18 Jan 2024 16:00:00 -0000\n\nHi Team,\n\nHere are the key takeaways from today's sprint review:\n- API endpoint latency reduced by 25% across all microservices\n- Production CI/CD deployment pipeline fully green\n- Great work everyone!\n\nBest,\nDevOps Lead"
+  },
+  {
+    "id": "email_006",
+    "subject": "[RESOLVED] IT Ticket #84920: Monitor Cable Replacement",
+    "from": "helpdesk@company.com",
+    "display_name": "IT Service Desk",
+    "to": "user@company.com",
+    "date": "2024-01-19T09:15:00Z",
+    "threat_type": "LEGITIMATE",
+    "body_preview": "Your IT ticket #84920 regarding monitor cable replacement has been marked as resolved by technician...",
+    "raw_content": "Received: from helpdesk-mail.company.com ([10.0.0.12]) by mail.company.com; Fri, 19 Jan 2024 09:15:02 -0000\nAuthentication-Results: mail.company.com; spf=pass; dkim=pass; dmarc=pass\nFrom: \"IT Service Desk\" <helpdesk@company.com>\nTo: <user@company.com>\nSubject: [RESOLVED] IT Ticket #84920: Monitor Cable Replacement\nDate: Fri, 19 Jan 2024 09:15:00 -0000\n\nHello User,\n\nYour IT support request #84920 (Monitor Cable Replacement) has been marked as resolved by our technician.\nIf you still need assistance, simply reply directly to this email.\n\nThank you,\nIT Helpdesk Team"
+  }
+]

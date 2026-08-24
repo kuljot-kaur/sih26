@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+mail-parser
+dnspython
+authres
+google-generativeai
+python-multipart
+python-dotenv
